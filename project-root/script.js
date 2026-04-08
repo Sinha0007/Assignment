@@ -39,11 +39,59 @@ document.addEventListener('DOMContentLoaded', loadComponents);
 
 function initializeApp() {
     initGallery();
+    initZoom();
     initFAQ();
     initIndustriesCarousel();
     initProcess();
     initTestimonials();
     initModals();
+}
+
+/**
+ * Image Zoom Logic
+ */
+function initZoom() {
+    const mainImageContainer = document.querySelector('.main-image');
+    const featuredImage = document.getElementById('featured-image');
+    const lens = document.getElementById('zoom-lens');
+    const preview = document.getElementById('zoom-preview');
+
+    if (!mainImageContainer || !featuredImage || !lens || !preview) return;
+
+    mainImageContainer.addEventListener('mousemove', moveLens);
+    mainImageContainer.addEventListener('mouseenter', () => {
+        preview.style.display = 'block';
+        lens.style.display = 'block';
+    });
+    mainImageContainer.addEventListener('mouseleave', () => {
+        preview.style.display = 'none';
+        lens.style.display = 'none';
+    });
+
+    function moveLens(e) {
+        const rect = mainImageContainer.getBoundingClientRect();
+        
+        // Calculate position
+        let x = e.clientX - rect.left - (lens.offsetWidth / 2);
+        let y = e.clientY - rect.top - (lens.offsetHeight / 2);
+
+        // Padding constraints
+        if (x > rect.width - lens.offsetWidth) x = rect.width - lens.offsetWidth;
+        if (x < 0) x = 0;
+        if (y > rect.height - lens.offsetHeight) y = rect.height - lens.offsetHeight;
+        if (y < 0) y = 0;
+
+        lens.style.left = x + "px";
+        lens.style.top = y + "px";
+
+        // Calculate zoom ratio
+        const cx = preview.offsetWidth / lens.offsetWidth;
+        const cy = preview.offsetHeight / lens.offsetHeight;
+
+        preview.style.backgroundImage = "url('" + featuredImage.src + "')";
+        preview.style.backgroundSize = (rect.width * cx) + "px " + (rect.height * cy) + "px";
+        preview.style.backgroundPosition = "-" + (x * cx) + "px -" + (y * cy) + "px";
+    }
 }
 
 /**

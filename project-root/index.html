@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -20,28 +20,22 @@
             <img src="./assets/ce5a170c60004b853d7c68fb0ec5bf7ee4e75417 (1).png" alt="Mangalam HDPE Pipes"
                 class="navbar__logo">
             <nav class="navbar__nav">
-                <a href="#" class="nav-link">About Us</a>
-                <button class="nav-item-dropdown">
-                    Products
-                    <img src="assets/icons/Chevron down.svg" alt="Dropdown" class="dropdown-icon">
-                </button>
-                <button class="nav-btn">Contact Us</button>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#contact" class="nav-btn" style="text-decoration: none; display: flex; align-items: center; justify-content: center;">Contact Us</a>
             </nav>
         </div>
     </header>
 
-    <main>
-        <section class="hero section-bg">
+    <section class="hero section section-bg" id="about">
         <div class="hero-container container">
 
             <!-- Breadcrumb -->
-            <div class="hero-header">
-                <nav class="breadcrumb">
-                    <a href="#">Products</a>
-                    <img src="assets/icons/Chevron down.svg" alt="Dropdown" class="dropdown-icon">
-                    <span class="current">Two For One Twister</span>
-                </nav>
-            </div>
+            <nav class="breadcrumb">
+                <a href="#">Products</a>
+                <img src="assets/icons/CaretRight.svg" alt="Dropdown" class="dropdown-icon">
+                <span class="current">Two For One Twister</span>
+            </nav>
 
             <div class="hero-content">
 
@@ -52,36 +46,50 @@
                             <img src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" alt="Main Product Image"
                                 id="featured-image">
 
+                            <!-- Zoom Lens -->
+                            <div id="zoom-lens" class="zoom-lens">
+                                <div class="zoom-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M21 21L16.65 16.65" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M11 8V14M8 11H14" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </div>
+
                             <!-- Centered Navigation Arrows -->
                             <button class="arrow prev" id="prev-btn" aria-label="Previous Image">
                                 <img src="assets/Icon.svg" alt="Prev">
                             </button>
                             <button class="arrow next" id="next-btn" aria-label="Next Image">
-                                <img src="assets/Icon.svg" alt="Next" class="icon-rotate-180">
+                                <img src="assets/Icon.svg" alt="Next" style="transform: rotate(180deg);">
                             </button>
                         </div>
                     </div>
 
+                    <!-- Zoom Preview -->
+                    <div id="zoom-preview" class="zoom-preview"></div>
+
                     <!-- Fixed 80x80 Thumbnails -->
                     <div class="thumbnails">
-                        <button type="button" class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" aria-label="View product thumbnail 1">
+                        <div class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg">
                             <img src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" alt="Thumbnail 1">
-                        </button>
-                        <button type="button" class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" aria-label="View product thumbnail 2">
+                        </div>
+                        <div class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg">
                             <img src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" alt="Thumbnail 1">
-                        </button>
-                        <button type="button" class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" aria-label="View product thumbnail 3">
+                        </div>
+                        <div class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg">
                             <img src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" alt="Thumbnail 1">
-                        </button>
-                        <button type="button" class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" aria-label="View product thumbnail 4">
+                        </div>
+                        <div class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg">
                             <img src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" alt="Thumbnail 1">
-                        </button>
-                        <button type="button" class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" aria-label="View product thumbnail 5">
+                        </div>
+                        <div class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg">
                             <img src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" alt="Thumbnail 1">
-                        </button>
-                        <button type="button" class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" aria-label="View product thumbnail 6">
+                        </div>
+                        <div class="thumbnail active" data-src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg">
                             <img src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" alt="Thumbnail 1">
-                        </button>
+                        </div>
                     </div>
                 </div>
 
@@ -129,7 +137,7 @@
 
                     <div class="price-card">
                         <p class="price-label">Price Range</p>
-                        <p class="price-value">â‚¹4,80,000 - 7,90,000</p>
+                        <p class="price-value">₹4,80,000 - 7,90,000</p>
                         <div class="price-tags">
                             <span class="tag warning">Shipping: 6-12 days</span>
                             <span class="tag gray">Returns: If returned within 7 days</span>
@@ -143,7 +151,7 @@
                         <button class="btn btn-primary">Get Custom Quote</button>
                         <button class="btn btn-secondary">
                             View Technical Specs
-                            <img src="assets/icons/quotes.svg" alt="Specs">
+                            <img src="assets/icons/vector.svg" alt="Specs">
                         </button>
                     </div>
                 </div>
@@ -166,7 +174,7 @@
     </section>
 
     <!-- Technical Specifications Section -->
-    <section class="specs section-bg">
+    <section class="specs section section-bg">
         <div class="specs-container container">
             <!-- Header -->
             <div class="specs-header">
@@ -176,8 +184,7 @@
             </div>
 
             <!-- Table -->
-            <div class="specs-content">
-                <div class="specs-table">
+            <div class="specs-table">
                 <div class="table-row table-header">
                     <div>PARAMETER</div>
                     <div>SPECIFICATION</div>
@@ -185,7 +192,7 @@
 
                 <div class="table-row">
                     <div>Pipe Diameter Range</div>
-                    <div>20mm to 1600mm (3/4â€ to 63â€)</div>
+                    <div>20mm to 1600mm (3/4” to 63”)</div>
                 </div>
                 <div class="table-row">
                     <div>Pressure Rating</div>
@@ -221,12 +228,12 @@
                     <div>Up to 500mm (for smaller diameters)</div>
                 </div>
                 <div class="table-row">
-                    <div>Country of Origin</div>
-                    <div class="specs-origin">
-                        <span class="specs-origin-flag">ðŸ‡®ðŸ‡³</span>
-                        India
-                    </div>
+                <div>Country of Origin</div>
+                <div class="specs-origin">
+                    <span class="specs-origin-flag">🇮🇳</span>
+                    India
                 </div>
+            </div>
             </div>
 
             <!-- Action -->
@@ -236,12 +243,11 @@
                     Download Full Technical Datasheet
                 </button>
             </div>
-            </div>
         </div>
     </section>
 
     <!-- Feature Cards Section -->
-    <section class="features section-bg">
+    <section class="features section section-bg">
         <div class="features-container container">
 
             <!-- Header -->
@@ -252,8 +258,7 @@
             </div>
 
             <!-- Grid -->
-            <div class="features-content">
-                <div class="features-grid">
+            <div class="features-grid">
 
                 <!-- Card 1 -->
                 <div class="feature-card">
@@ -304,38 +309,34 @@
                         engineers and contractors the confidence of internationally recognized quality assurance.</p>
                 </div>
 
-                </div>
+            </div>
 
             <!-- CTA -->
             <div class="features-cta">
                 <button class="cta-btn">Request a Quote</button>
-            </div>
             </div>
 
         </div>
     </section>
 
     <!-- FAQ Section -->
-    <section class="faq section-bg">
+    <section class="faq section section-bg">
         <div class="faq-container container">
 
             <!-- Title -->
-            <div class="faq-header">
-                <h2 class="faq-title">Frequently Asked Questions</h2>
-            </div>
+            <h2 class="faq-title">Frequently Asked Questions</h2>
 
             <!-- Accordion -->
-            <div class="faq-content">
-                <div class="faq-list">
+            <div class="faq-list">
 
-                <div class="faq-item active">
-                    <button type="button" class="faq-question" aria-label="Toggle FAQ answer">
+                <div class="faq-item">
+                    <div class="faq-question">
                         <span>What sizes of HDPE pipes do you manufacture?</span>
                         <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D0D0D"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9" />
                         </svg>
-                    </button>
+                    </div>
                     <div class="faq-answer">
                         We manufacture HDPE pipes ranging from 20mm to 1600mm in diameter, covering a full range of SDR
                         ratings from SDR 6 to SDR 41. Custom sizes and pressure classes can be produced on request for
@@ -344,13 +345,13 @@
                 </div>
 
                 <div class="faq-item">
-                    <button type="button" class="faq-question" aria-label="Toggle FAQ answer">
+                    <div class="faq-question">
                         <span>What certifications do your HDPE pipes carry?</span>
                         <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D0D0D"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9" />
                         </svg>
-                    </button>
+                    </div>
                     <div class="faq-answer">
                         Our pipes are certified under BIS (IS 4984 & IS 14333), ISO 4427, and ASTM D3035 standards. They
                         also carry CE certification for European markets, ensuring compliance with all major
@@ -359,13 +360,13 @@
                 </div>
 
                 <div class="faq-item">
-                    <button type="button" class="faq-question" aria-label="Toggle FAQ answer">
+                    <div class="faq-question">
                         <span>What is the expected service life of your HDPE pipes?</span>
                         <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D0D0D"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9" />
                         </svg>
-                    </button>
+                    </div>
                     <div class="faq-answer">
                         When installed at design conditions (20Â°C, PN 10), our HDPE pipes are engineered to last 50+
                         years. The material's resistance to corrosion, abrasion, and chemical degradation significantly
@@ -374,13 +375,13 @@
                 </div>
 
                 <div class="faq-item">
-                    <button type="button" class="faq-question" aria-label="Toggle FAQ answer">
+                    <div class="faq-question">
                         <span>Which joining methods are compatible with your pipes?</span>
                         <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D0D0D"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9" />
                         </svg>
-                    </button>
+                    </div>
                     <div class="faq-answer">
                         Our HDPE pipes are compatible with butt fusion, electrofusion, and mechanical (flange or
                         compression) joining methods. Butt and electrofusion create fully leak-proof monolithic joints,
@@ -389,13 +390,13 @@
                 </div>
 
                 <div class="faq-item">
-                    <button type="button" class="faq-question" aria-label="Toggle FAQ answer">
+                    <div class="faq-question">
                         <span>Do you offer custom orders for large infrastructure projects?</span>
                         <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D0D0D"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9" />
                         </svg>
-                    </button>
+                    </div>
                     <div class="faq-answer">
                         Yes. We regularly partner with government bodies, EPC contractors, and infrastructure developers
                         on large-scale projects. Custom formulations, pressure ratings, colors, and certifications can
@@ -404,13 +405,13 @@
                 </div>
 
                 <div class="faq-item">
-                    <button type="button" class="faq-question" aria-label="Toggle FAQ answer">
+                    <div class="faq-question">
                         <span>What temperature range can your HDPE pipes handle?</span>
                         <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D0D0D"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9" />
                         </svg>
-                    </button>
+                    </div>
                     <div class="faq-answer">
                         Our HDPE pipes operate reliably across a temperature range of -40Â°C to +60Â°C (-40Â°F to +140Â°F),
                         making them suitable for cold climate water distribution, desert irrigation systems, and
@@ -418,7 +419,7 @@
                     </div>
                 </div>
 
-                </div>
+            </div>
 
             <!-- CTA Box -->
             <div class="faq-cta">
@@ -431,13 +432,12 @@
                     <button type="button" id="catalogue-btn">Request Catalogue</button>
                 </div>
             </div>
-            </div>
 
         </div>
     </section>
 
     <!-- Industries Section -->
-    <section class="industries section-bg">
+    <section class="industries section section-bg">
         <div class="industries-container container">
 
             <!-- Header -->
@@ -452,14 +452,13 @@
                         <img src="assets/Icon.svg" alt="Left">
                     </button>
                     <button class="ind-arrow ind-arrow-right" id="ind-next" aria-label="Scroll Right">
-                        <img src="assets/Icon.svg" alt="Right" class="icon-rotate-180">
+                        <img src="assets/Icon.svg" alt="Right" style="transform: rotate(180deg);">
                     </button>
                 </div>
             </div>
 
             <!-- Scrollable Track -->
-            <div class="industries-content">
-                <div class="industries-wrapper">
+            <div class="industries-wrapper">
                 <div class="industries-track" id="industries-track">
 
                     <div class="industry-card">
@@ -525,13 +524,12 @@
 
                 </div>
             </div>
-            </div>
 
         </div>
     </section>
 
     <!-- Manufacturing Process Section -->
-    <section class="process section-bg">
+    <section class="process section section-bg">
         <div class="process-container container">
 
             <!-- HEADER -->
@@ -591,7 +589,7 @@
                         </button>
 
                         <button class="slider right" id="slider-next" aria-label="Next image">
-                            <img src="assets/Icon.svg" alt="Next" class="icon-rotate-180" />
+                            <img src="assets/Icon.svg" alt="Next" style="transform: rotate(180deg);" />
                         </button>
                     </div>
 
@@ -603,7 +601,7 @@
     </section>
 
     <!-- Testimonials Section -->
-    <section class="testimonials section-bg">
+    <section class="testimonials section section-bg">
         <div class="testimonials-container container">
 
             <!-- HEADER & ARROWS -->
@@ -614,8 +612,7 @@
             </div>
 
             <!-- CAROUSEL -->
-            <div class="testimonials-content">
-                <div class="testimonials-wrapper">
+            <div class="testimonials-wrapper">
                 <div class="testimonials-track">
 
                     <!-- CARD 1 -->
@@ -631,7 +628,7 @@
                         </div>
                         <div class="testimonial-user">
                             <!-- Using placeholder icons/images that are available -->
-                            <div class="avatar-placeholder"></div>
+                            <div style="background: #E5E7EB; border-radius: 50%; width: 48px; height: 48px;"></div>
                             <div>
                                 <p class="user-name">Johann Mueller</p>
                                 <p class="user-role">Production Director</p>
@@ -650,7 +647,7 @@
                             </p>
                         </div>
                         <div class="testimonial-user">
-                            <div class="avatar-placeholder"></div>
+                            <div style="background: #E5E7EB; border-radius: 50%; width: 48px; height: 48px;"></div>
                             <div>
                                 <p class="user-name">Carlos Mendoza</p>
                                 <p class="user-role">Operations Manager</p>
@@ -670,7 +667,7 @@
                             </p>
                         </div>
                         <div class="testimonial-user">
-                            <div class="avatar-placeholder"></div>
+                            <div style="background: #E5E7EB; border-radius: 50%; width: 48px; height: 48px;"></div>
                             <div>
                                 <p class="user-name">Rajesh Kumar</p>
                                 <p class="user-role">Manufacturing Head</p>
@@ -690,7 +687,7 @@
                             </p>
                         </div>
                         <div class="testimonial-user">
-                            <div class="avatar-placeholder"></div>
+                            <div style="background: #E5E7EB; border-radius: 50%; width: 48px; height: 48px;"></div>
                             <div>
                                 <p class="user-name">Marcus Weiss</p>
                                 <p class="user-role">Sustainability Lead</p>
@@ -710,7 +707,7 @@
                             </p>
                         </div>
                         <div class="testimonial-user">
-                            <div class="avatar-placeholder"></div>
+                            <div style="background: #E5E7EB; border-radius: 50%; width: 48px; height: 48px;"></div>
                             <div>
                                 <p class="user-name">Aisha Patel</p>
                                 <p class="user-role">Facility Head</p>
@@ -720,13 +717,12 @@
 
                 </div>
             </div>
-            </div>
 
         </div>
     </section>
 
     <!-- Portfolio Section -->
-    <section class="portfolio section-bg">
+    <section class="portfolio section section-bg" id="products">
         <div class="portfolio-container container">
 
             <!-- HEADER -->
@@ -739,8 +735,7 @@
             </div>
 
             <!-- CARDS -->
-            <div class="portfolio-content">
-                <div class="portfolio-grid">
+            <div class="portfolio-grid">
 
                 <!-- CARD 1 -->
                 <div class="portfolio-card">
@@ -787,12 +782,12 @@
                     </div>
                 </div>
 
-                </div>
+            </div>
 
             <!-- CTA -->
             <div class="portfolio-cta">
                 <div class="cta-left">
-                    <h3>Didnâ€™t find what <span class="highlight-primary">you're looking for?</span></h3>
+                    <h3>Didn't find what <span style="color: #2B3990;">you're looking for?</span></h3>
                     <p>Talk to our experts for custom solutions and tailored guidence.</p>
                 </div>
                 <button class="cta-btn">
@@ -800,66 +795,63 @@
                     Talk to an Expert
                 </button>
             </div>
-            </div>
 
         </div>
     </section>
 
     <!-- Resources & Downloads Section -->
-    <section class="resources section-bg">
-        <div class="resources-container container">
+<section class="resources">
+  <div class="resources-container">
 
-            <!-- HEADER -->
-            <div class="resources-header">
-                <h2>Resources & Downloads</h2>
-                <p>
-                    Get all the technical documentation and resources you need to make informed decisions about our HDPE
-                    piping solutions.
-                </p>
-            </div>
+    <!-- HEADER -->
+    <div class="resources-header">
+      <h2>Resources & Downloads</h2>
+      <p>
+        Get all the technical documentation and resources you need to make informed decisions about our HDPE
+        piping solutions.
+      </p>
+    </div>
 
-            <!-- LIST -->
-            <div class="resources-content">
-                <div class="resources-list">
+    <!-- LIST -->
+    <div class="resources-list">
 
-                <!-- ITEM -->
-                <div class="resource-item">
-                    <p>HDPE Pipe Installation Manual (PDF)</p>
-                    <button type="button" class="download" aria-label="Download HDPE Pipe Installation Manual PDF">
-                        <span>Download PDF</span>
-                        <img src="assets/icons/download1.svg" alt="Download" />
-                    </button>
-                </div>
+      <!-- ITEM -->
+      <div class="resource-item">
+        <p>HDPE Pipe Installation Manual (PDF)</p>
 
-                <!-- ITEM -->
-                <div class="resource-item">
-                    <p>Maintenance & Inspection Handbook (PDF)</p>
-                    <button type="button" class="download" aria-label="Download Maintenance and Inspection Handbook PDF">
-                        <span>Download PDF</span>
-                        <img src="assets/icons/download1.svg" alt="Download" />
-                    </button>
-                </div>
-
-                <!-- ITEM -->
-                <div class="resource-item">
-                    <p>Engineering Specifications Sheet (PDF)</p>
-                    <button type="button" class="download" aria-label="Download Engineering Specifications Sheet PDF">
-                        <span>Download PDF</span>
-                        <img src="assets/icons/download1.svg" alt="Download" />
-                    </button>
-                </div>
-
-            </div>
-            </div>
-
+        <div class="download">
+          <span>Download PDF</span>
+          <img src="assets/icons/download1.svg" alt="Download Icon" />
         </div>
-    </section>
+      </div>
+
+      <div class="resource-item">
+        <p>Maintenance & Inspection Handbook (PDF)</p>
+
+        <div class="download">
+          <span>Download PDF</span>
+          <img src="assets/icons/download1.svg" alt="Download Icon" />
+        </div>
+      </div>
+
+      <div class="resource-item">
+        <p>Engineering Specifications Sheet (PDF)</p>
+
+        <div class="download">
+          <span>Download PDF</span>
+          <img src="assets/icons/download1.svg" alt="Download Icon" />
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
 
     <!-- CTA Section -->
-    <section class="cta section-bg">
+    <section class="cta section section-bg" id="contact">
         <div class="cta-container container">
 
-            <div class="cta-header"></div>
             <div class="cta-content">
 
                 <!-- LEFT -->
@@ -912,111 +904,108 @@
 
         </div>
     </section>
-    </main>
 
-    <!-- FOOTER -->
-    <footer class="footer">
+  <footer class="footer">
 
-        <div class="footer-container container">
+  <div class="footer-container">
 
-            <!-- TOP BANNER -->
-            <div class="footer-banner">
-                <img src="assets/ce5a170c60004b853d7c68fb0ec5bf7ee4e75417 (1).png" class="logo"
-                    alt="Mangalam HDPE PIPES" onerror="this.src='assets/Icon.svg'" />
+    <!-- TOP BANNER -->
+    <div class="footer-banner">
+      <img src="assets/logo.png" class="logo" alt="Meera Industries Logo" />
 
-                <p>
-                    Premium <span>HDPE Pipes & Fittings</span><br />
-                    Manufacturer in South India
-                </p>
-            </div>
+      <p>
+        Premium <span>HDPE Pipes & Fittings</span><br />
+        Manufacturer in South India
+      </p>
+    </div>
 
-            <!-- MAIN GRID -->
-            <div class="footer-grid">
+    <!-- MAIN GRID -->
+    <div class="footer-grid">
 
-                <!-- ABOUT -->
-                <div class="footer-col">
-                    <h4>About Us</h4>
-                    <a href="#">About Us</a>
-                </div>
+      <!-- ABOUT -->
+      <div class="footer-col">
+        <h4>About Us</h4>
+        <a href="#">About Us</a>
+      </div>
 
-                <!-- CATEGORIES -->
-                <div class="footer-col">
-                    <h4>Categories</h4>
-                    <a href="#">Packaging Industry Solutions</a>
-                    <a href="#">Fishnet Manufacturing</a>
-                    <a href="#">PPMF/Tapes and Twines</a>
-                    <a href="#">FIBC and Woven Sack</a>
-                    <a href="#">Carpet and Rugs Industry</a>
-                    <a href="#">Technical Textiles</a>
-                </div>
+      <!-- CATEGORIES -->
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="#">Packaging Industry Solutions</a>
+        <a href="#">Fishnet Manufacturing</a>
+        <a href="#">PPMF/Tapes and Twines</a>
+        <a href="#">FIBC and Woven Sack</a>
+        <a href="#">Carpet and Rugs Industry</a>
+        <a href="#">Technical Textiles</a>
+      </div>
 
-                <!-- PRODUCTS -->
-                <div class="footer-col">
-                    <h4>Products</h4>
-                    <a href="#">Two For One Twister</a>
-                    <a href="#">TPRS Twister Machine</a>
-                    <a href="#">Ring Twisting Machines</a>
-                    <a href="#">Covering Machines</a>
-                    <a href="#">Heat Setting Equipment</a>
-                    <a href="#">Servo Controlled Winders</a>
-                </div>
+      <!-- PRODUCTS -->
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="#">Two For One Twister</a>
+        <a href="#">TPRS Twister Machine</a>
+        <a href="#">Ring Twisting Machines</a>
+        <a href="#">Covering Machines</a>
+        <a href="#">Heat Setting Equipment</a>
+        <a href="#">Servo Controlled Winders</a>
+      </div>
 
-                <!-- CONTACT -->
-                <div class="footer-col contact">
+      <!-- CONTACT -->
+      <div class="footer-col contact">
 
-                    <h4>Contact</h4>
+        <h4>Contact</h4>
 
-                    <div class="contact-item">
-                        <img src="assets/icons/MapPinLine.svg" alt="Location" onerror="this.style.display='none'" />
-                        <p>2126, Road No. 2, GIDC Sachin, Surat - 394 230<br>Gujarat, India</p>
-                    </div>
-
-                    <div class="contact-item">
-                        <img src="assets/icons/Phone2.svg" alt="Phone" onerror="this.style.display='none'" />
-                        <p>+91-XXX-XXX-XXXX</p>
-                    </div>
-
-                    <div class="contact-item">
-                        <img src="assets/icons/EnvelopeSimple.svg" alt="Email" onerror="this.style.display='none'" />
-                        <p>info@meeraind.com</p>
-                    </div>
-
-                    <div class="contact-item">
-                        <img src="assets/icons/Headset.svg" alt="Support" onerror="this.style.display='none'" />
-                        <p>support@meeraind.com</p>
-                    </div>
-
-                    <div class="footer-divider"></div>
-
-                    <!-- SOCIAL -->
-                    <div class="socials">
-                        <img src="assets/icons/in.svg" alt="LinkedIn" onerror="this.style.display='none'" />
-                        <img src="assets/icons/x.svg" alt="Twitter" onerror="this.style.display='none'" />
-                        <img src="assets/icons/insta.svg" alt="Instagram" onerror="this.style.display='none'" />
-                    </div>
-
-                </div>
-
-            </div>
-
+        <div class="contact-item">
+          <img src="assets/icons/MapPinLine.svg" alt="Location" />
+          <p>2126, Road No. 2, GIDC Sachin, Surat, Gujarat 394230</p>
         </div>
 
-        <!-- BOTTOM BAR -->
-        <div class="footer-bottom">
-            <div class="footer-bottom-container container">
-
-                <p>Copyright Â© 2025 Meera Industries Limited | All Rights Reserved</p>
-
-                <div class="links">
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Terms of Service</a>
-                    <a href="#">Sitemap</a>
-                </div>
-
-            </div>
+        <div class="contact-item">
+          <img src="assets/icons/Phone2.svg" alt="Phone" />
+          <p>+91-XXXXX-XXXXX</p>
         </div>
 
-    </footer>
+        <div class="contact-item">
+          <img src="assets/icons/EnvelopeSimple.svg" alt="Email" />
+          <p>info@meeraind.com</p>
+        </div>
+
+        <div class="contact-item">
+          <img src="assets/icons/Headset.svg" alt="Support" />
+          <p>support@meeraind.com</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SOCIAL -->
+        <div class="socials">
+          <img src="assets/icons/in.svg" alt="LinkedIn" />
+          <img src="assets/icons/x.svg" alt="Twitter/X" />
+          <img src="assets/icons/insta.svg" alt="Instagram" />
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-container container">
+
+      <p>Copyright © 2025 Meera Industries Limited | All Rights Reserved</p>
+
+      <div class="links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+
+    </div>
+  </div>
+
+</footer>
 
     <!-- Datasheet Modal -->
     <div class="datasheet-modal-overlay" id="datasheet-modal">
@@ -1033,15 +1022,15 @@
             <div class="datasheet-modal-body">
                 <div class="datasheet-form">
                     <div class="datasheet-form-group">
-                        <label class="datasheet-label">Your Email <span class="datasheet-required-star">*</span></label>
-                        <div class="datasheet-input-wrapper datasheet-input-wrapper-left-border">
+                        <label class="datasheet-label">Your Email <span style="color: #4D545C;">*</span></label>
+                        <div class="datasheet-input-wrapper" style="border-left: 1px solid #E1E3E8;">
                             <input type="email" class="datasheet-input" id="datasheet-email" placeholder="example@gmail.com" />
                         </div>
                     </div>
                     
                     <div class="datasheet-form-group">
                         <label class="datasheet-label">Your Contact <span>(Optional)</span></label>
-                        <div class="datasheet-input-wrapper datasheet-input-wrapper-left-border">
+                        <div class="datasheet-input-wrapper" style="border-left: 1px solid #E1E3E8;">
                             <input type="tel" class="datasheet-input" id="datasheet-contact" placeholder="+91-0000000000" />
                         </div>
                     </div>
@@ -1050,8 +1039,8 @@
             
             <div class="datasheet-modal-footer">
                 <button class="datasheet-download-btn" id="datasheet-download-action" disabled>
-                    <span class="datasheet-download-icon-wrap">
-                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="datasheet-download-icon">
+                    <span style="display:flex;align-items:center;padding:2px 0;">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 6px;">
                             <path d="M14 10V12.6667C14 13.0203 13.8595 13.3594 13.6095 13.6095C13.3594 13.8595 13.0203 14 12.6667 14H3.33333C2.97971 14 2.64057 13.8595 2.39052 13.6095C2.14048 13.3594 2 13.0203 2 12.6667V10M4.66667 6.66667L8 10M8 10L11.3333 6.66667M8 10V2" stroke="white" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                     </span>
@@ -1064,7 +1053,7 @@
     <!-- Call Back Modal -->
     <div class="datasheet-modal-overlay" id="callback-modal">
         <div class="datasheet-modal callback-modal">
-            <div class="datasheet-modal-header callback-modal-header">
+            <div class="datasheet-modal-header" style="background: #F9FAFB;">
                 <h3 class="datasheet-modal-title">Request a call back</h3>
                 <button class="datasheet-modal-close" id="callback-modal-close" aria-label="Close">
                     <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1073,8 +1062,8 @@
                 </button>
             </div>
             
-            <div class="datasheet-modal-body callback-modal-body">
-                <div class="datasheet-form callback-datasheet-form">
+            <div class="datasheet-modal-body" style="height: 236px; display: flex; align-items: center;">
+                <div class="datasheet-form" style="gap: 12px; width: 100%;">
                     <!-- Input 1 -->
                     <div class="datasheet-input-wrapper">
                         <input type="text" class="datasheet-input" placeholder="Full Name" />
@@ -1088,15 +1077,15 @@
                         <input type="email" class="datasheet-input" placeholder="Email Address" />
                     </div>
                     <!-- Input 4 -->
-                    <div class="callback-phone-wrapper">
-                        <div class="callback-country-code">
-                            <span class="callback-country-text">+91</span>
+                    <div style="display: flex; height: 40px; border-radius: 8px; border: 1px solid #E1E3E8; background: #FFFFFF; box-shadow: 0px 1px 2px 0px rgba(10, 13, 20, 0.03); width: 100%; overflow: hidden;">
+                        <div style="display: flex; align-items: center; justify-content: center; width: 63px; height: 100%; background: #FFFFFF; gap: 8px;">
+                            <span style="font-family: 'Inter'; font-size: 14px; color: #0D0D0D;">+91</span>
                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M4 6L8 10L12 6" stroke="#959BA4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
                             </svg>
                         </div>
-                        <div class="callback-phone-divider"></div>
-                        <div class="callback-phone-input-wrap">
+                        <div style="width: 1px; height: 100%; background: #E1E3E8;"></div>
+                        <div style="flex: 1; display: flex; align-items: center; padding: 0 10px;">
                             <input type="tel" class="datasheet-input" placeholder="7003026616" />
                         </div>
                     </div>
@@ -1116,3 +1105,4 @@
 </body>
 
 </html>
+

@@ -5,7 +5,7 @@
         <div class="hero-header">
             <nav class="breadcrumb">
                 <a href="#">Products</a>
-                <img src="assets/icons/Chevron down.svg" alt="Dropdown" class="dropdown-icon">
+                <img src="assets/icons/CaretRight.svg" alt="Dropdown" class="dropdown-icon">
                 <span class="current">Two For One Twister</span>
             </nav>
         </div>
@@ -18,6 +18,18 @@
                     <div class="main-image">
                         <img src="./assets/b2bbeacab99354ed8115ebeb93ea4f25afce46fb.jpg" alt="Main Product Image"
                             id="featured-image">
+                        
+                        <!-- Zoom Lens -->
+                        <div id="zoom-lens" class="zoom-lens">
+                            <!-- Optional icon -->
+                            <div class="zoom-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M21 21L16.65 16.65" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M11 8V14M8 11H14" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
 
                         <!-- Centered Navigation Arrows -->
                         <button class="arrow prev" id="prev-btn" aria-label="Previous Image">
@@ -27,6 +39,9 @@
                             <img src="assets/Icon.svg" alt="Next" class="icon-rotate-180">
                         </button>
                     </div>
+
+                    <!-- Zoom Preview -->
+                    <div id="zoom-preview" class="zoom-preview"></div>
                 </div>
 
                 <!-- Fixed 80x80 Thumbnails -->
@@ -110,7 +125,7 @@
                     <button class="btn btn-primary">Get Custom Quote</button>
                     <button class="btn btn-secondary">
                         View Technical Specs
-                        <img src="assets/icons/quotes.svg" alt="Specs">
+                        <img src="assets/icons/vector.svg" alt="Specs">
                     </button>
                 </div>
             </div>
